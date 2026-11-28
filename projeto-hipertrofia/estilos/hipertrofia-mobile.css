@@ -2,3 +2,54 @@
     margin: 0;
     padding: 0;
 }
+
+
+.check {
+    color: var(--cor-vermelho);
+    font-weight: bold;
+}
+
+body {
+    background-color: var(--cor-branco);
+    color: var(--cor-preto);
+    font-family: 'Roboto', sans-serif;
+}
+
+header{
+    background-color: var(--cor-preto);
+    color: var(--cor-branco);
+}
+
+header img{
+    display: block;
+    width: 100px;
+    height: 100%;
+}
+
+.menu-hamburguer{
+    display: none;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+button {
+    background-color: var(--cor-vermelho);
+}
+
+.menu-hamburguer span {
+    display: block;
+    width: 30px;
+    height: 4px;
+    background-color: var(--cor-branco);
+    margin: 6px 0;
+    border-radius: 2px;
+}
+
+:root {
+    /* Cores principais */
+    --cor-preto: #171717;
+    --cor-vermelho: #D62828;
+    --cor-branco: #FFFFFF;
+}
