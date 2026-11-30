@@ -21,13 +21,13 @@ header {
 
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 10px;
 
     padding: 3px 10px;
 }
 
 header img {
-    width: 45px;
+    width: 70px;
     height: auto;
 }
 
@@ -38,10 +38,10 @@ header h2 {
 .menu-hamburguer {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 0px;
 
     margin-left: auto;
-    padding: 5px;
+    padding: 2px;
 
     background: none;
     border: none;
@@ -60,19 +60,16 @@ header h2 {
 .hero {
     position: relative;
     overflow: hidden;
+    min-height: 450px;
     background-color: var(--cor-preto);
 }
 
-
-.hero img{
-    display: block;
+.hero img {
+    position: absolute;
     width: 100%;
-    height: auto;
+    height: 100%;
     object-fit: cover;
     inset: 0;
-
-    position: absolute;
-
 }
 
 
@@ -94,14 +91,24 @@ header h2 {
     z-index: 2;
     color: var(--cor-branco);
     padding: 30px 20px;
-    margin-right: 300px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+
 }
 
 .hero-conteudo h1{
     margin-bottom: 15px;
+
+
+ 
 }
 .hero-conteudo p{
     margin-bottom: 15px;
+    grid-column: 1;
+
+
 }
 
 .hero a{
@@ -109,6 +116,7 @@ header h2 {
     border-radius: 5px;
     padding: 5px;
     text-decoration: none !important;
+    grid-column: 1;
 }
 
 .calculadora {
