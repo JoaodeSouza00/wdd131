@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="estilos/hipertrofia-desktop.css">
     <link rel="stylesheet" href="estilos/hipertrofia-mobile.css">
+    <link rel="stylesheet" href="estilos/hipertrofia-desktop.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
@@ -21,9 +22,18 @@
             <h2>Guia de Hipertrofia</h2>
 
             <button class="menu-hamburguer" aria-label="Abrir menu">
+                
                 <span></span>
                 <span></span>
                 <span></span>
+                <nav>
+                    <ul class="menu">
+                        <li>Inicio</li>
+                        <li>Suplementação</li>
+                        <li>Hipertrofia</li>
+                    </ul>
+                </nav>
+
             </button>
     </header>
 
@@ -59,25 +69,51 @@
 
             <div class="card">
                 <img src="imagens/icone-pote.png" alt="Ícone de Suplementos">
-                <h2>Suplementação</h2>
-                <p>Whey, creatina e albumina.</p>
+
+                <div class="card-conteudo">
+
+                    <h2>Suplementação</h2>
+                    <p>Whey, creatina e albumina.</p>
+                </div>
+                <span class="seta">›</span>
             </div>
     
             <div class="card">
-                <img src="imagens/icone-hipertrofia.png" alt="Ícone de Hipertrofia">
-                <h2>Hipertrofia</h2>
-                <p>Conceitos, treino e alimentação.</p>
+                <img src="imagens/icone-hipertrofia.png"
+                 alt="Ícone de Hipertrofia">
+
+                 <div class="card-conteudo">
+                    <h2>Hipertrofia</h2>
+                    <p>Conceitos, treino e alimentação.</p>
+                 </div>
+                 <span class="seta">›</span>
+               
+            </div>
+
+            <div class="card calculo">
+                                <img src="imagens/icone-calculadora.svg"
+                 alt="Ícone de Hipertrofia">
+
+                 <div class="card-conteudo">
+                    <h2>Calculadora</h2>
+                    <p>Descubra a qualidade ideal de proteína, creatina e aguá</p>
+                 </div>
+                 <span class="seta">›</span>
+
             </div>
         </section>
 
 
-        <section class="informacoes">
+        <section class="informacoes">           
             <h2>Por que usar o site?</h2>
             <ul>
                 <li><span class="check">✔</span> Informações confiáveis</li>
                 <li><span class="check">✔</span> Ferramentas práticas</li>
-                <li><span class="check">✔</span> Conteúdo direto e objetivo</li>
+                <li><span class="check">✔</span> Conteúdo direto e <strong>objetivo</strong></li>
+                <img src="imagens/refeicao-saudavel.jpg" alt="Refeição Saudável">
             </ul>
+            
+            
         </section>
 
         <footer>

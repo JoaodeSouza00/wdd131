@@ -1,0 +1,54 @@
+@media screen and (min-width: 37.5rem) {
+    .menu{
+        display: flex;
+        flex-direction: row;
+        
+    }
+
+    .menu-hamburguer{
+        display: none;
+    }
+
+    .atalhos {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        flex: 1;
+        padding: 15px;
+    }
+
+    .card img {
+        width: 45px;
+        height: 45px;
+        object-fit: contain;
+    }
+
+    .card .seta {
+        display: none;
+    }
+
+    .informacoes{
+        display: grid;
+
+    }
+
+    .informacoes img{
+
+        display: block;
+        float: right;
+        margin-bottom: 20px;
+        width: 300px;
+        height: auto;
+        object-fit: cover;
+        
+    }
+
+}
