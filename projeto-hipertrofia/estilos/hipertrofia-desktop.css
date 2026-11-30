@@ -1,10 +1,35 @@
-@media screen and (min-width: 37.5rem) {
+@media screen and (min-width: 44.75rem) {
     .menu{
         display: flex;
         flex-direction: row;
-        
-    }
+        font-family: 'Roboto', sans-serif;
+        gap: 20px;
+        justify-content: flex-start;
+        }
+        header {
+            justify-content: space-between;
+            padding: 12px 30px;
+        }
 
+        header img {
+            width: 45px;
+        }
+
+        header h2 {
+            font-size: 18px;
+        }
+
+        header nav {
+            margin-left: auto;
+        }
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
     .menu-hamburguer{
         display: none;
     }
@@ -41,7 +66,8 @@
     align-items: center;
     
     padding: 20px;
-    margin: 0 200px 0 200px;
+    margin: 0 100px 0 100px;
+    gap: 15px;
     }
 
     .informacoes img {
