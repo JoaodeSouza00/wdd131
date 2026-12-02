@@ -17,7 +17,7 @@
 			<h1>Avaliação do Produto</h1>
 		</header>
 
-		<form>
+		<form method="get" action="avaliacao.html">
 
 			<div class="form-group">
 				<label for="produto">Nome do Produto</label>
@@ -30,27 +30,27 @@
 					<legend>Classificação Geral</legend>
 
 						<label>
-							<input type="radio" name="classificacao" value="1" required>
+							<input type="radio" name="classificacao-1" value="1" required>
 							☆
 						</label>
 
 						<label>
-							<input type="radio" name="classificacao" value="2">
+							<input type="radio" name="classificacao-2" value="2">
 							☆☆
 						</label>
 
 						<label>
-							<input type="radio" name="classificacao" value="3">
+							<input type="radio" name="classificacao-3" value="3">
 							☆☆☆
 						</label>
 
 						<label>
-							<input type="radio" name="classificacao" value="4">
+							<input type="radio" name="classificacao-4" value="4">
 							☆☆☆☆
 						</label>
 
 						<label>
-							<input type="radio" name="classificacao" value="5">
+							<input type="radio" name="classificacao-5" value="5">
 							☆☆☆☆☆
 						</label>
 			</fieldset>
@@ -69,22 +69,22 @@
 				<legend>Recursos Úteis</legend>
 
 				<label>
-					<input type="checkbox" name="recursos" value="durabilidade">
+					<input type="checkbox" name="recursos" value="durabilidade" id="durabilidade">
 					Durabilidade
 				</label>
 
 				<label>
-					<input type="checkbox" name="recursos" value="facilidade">
+					<input type="checkbox" name="recursos" value="facilidade" id="facilidade">
 					Facilidade de Uso
 				</label>
 
 				<label>
-					<input type="checkbox" name="recursos" value="desempenho">
+					<input type="checkbox" name="recursos" value="desempenho" id="desempenho">
 					Desempenho
 				</label>
 
 				<label>
-					<input type="checkbox" name="recursos" value="design">
+					<input type="checkbox" name="recursos" value="design" id="design">
 					Design
 				</label>
 			</fieldset>
