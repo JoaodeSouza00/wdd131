@@ -56,14 +56,38 @@
 			</fieldset>
 
 			<div class="form-group">
-    <label for="data-instalacao">Data de Instalação</label>
-    <input
-        type="date"
-        id="data-instalacao"
-        name="data-instalacao"
-        required
-    >
-</div>
+				<label for="data-instalacao">Data de Instalação</label>
+				<input
+					type="date"
+					id="data-instalacao"
+					name="data-instalacao"
+					required
+				>
+			</div>
+
+			<fieldset>
+				<legend>Recursos Úteis</legend>
+
+				<label>
+					<input type="checkbox" name="recursos" value="durabilidade">
+					Durabilidade
+				</label>
+
+				<label>
+					<input type="checkbox" name="recursos" value="facilidade">
+					Facilidade de Uso
+				</label>
+
+				<label>
+					<input type="checkbox" name="recursos" value="desempenho">
+					Desempenho
+				</label>
+
+				<label>
+					<input type="checkbox" name="recursos" value="design">
+					Design
+				</label>
+			</fieldset>
 
 			<button type="submit">Enviar</button>
 		</form>
