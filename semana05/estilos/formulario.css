@@ -81,7 +81,7 @@ textarea {
     resize: vertical;
 }
 
-button[type="submit"] {
+input[type="submit"] {
     width: 100%;
     padding: 0.8rem;
     background-color: #1d4ed8;
@@ -94,7 +94,7 @@ button[type="submit"] {
     transition: background-color 0.3s ease;
 }
 
-button[type="submit"]:hover {
+input[type="submit"]:hover {
     background-color: #1e40af;
 }
 
