@@ -46,3 +46,20 @@ produtos.forEach((produto) => {
 
     campoProduto.appendChild(opcao);
 });
+
+
+const classificacoes = document.querySelectorAll(
+    'input[name="classificacao"]'
+);
+
+classificacoes.forEach((radio) => {
+    radio.addEventListener("invalid", () => {
+        radio.setCustomValidity(
+            "Por favor, selecione uma classificação."
+        );
+    });
+
+    radio.addEventListener("change", () => {
+        radio.setCustomValidity("");
+    });
+});
