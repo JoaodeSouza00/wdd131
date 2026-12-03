@@ -11,27 +11,27 @@ ultimaModificacao.textContent = `Última modificação: ${document.lastModified}
 const produtos = [
     {
         id: "fc-1888",
-        nome: "capacitor de fluxo",
+        nome: "Capacitor De Fluxo",
         classificacaomedia: 4.5
     },
     {
         id: "fc-2050",
-        nome: "fios elétricos",
+        nome: "Fios Elétricos",
         classificacaomedia: 4.7
     },
     {
         id: "fs-1987",
-        nome: "circuitos de tempo",
+        nome: "Circuitos De Tempo",
         classificacaomedia: 3.5
     },
     {
         id: "ac-2000",
-        nome: "reator de baixa tensão",
+        nome: "Reator De Baixa Tensão",
         classificacaomedia: 3.9
     },
     {
         id: "jj-1969",
-        nome: "equalizador de distorção",
+        nome: "Equalizador De Distorção",
         classificacaomedia: 5.0
     }
 ];
