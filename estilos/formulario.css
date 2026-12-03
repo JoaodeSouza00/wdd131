@@ -109,3 +109,20 @@ footer {
 footer p {
     margin-bottom: 0.5rem;
 }
+
+
+
+@media screen and (max-width: 600px) {
+    main {
+        margin: 1rem;
+        padding: 1rem;
+    }
+
+    h1 {
+        font-size: 1.4rem;
+    }
+
+    fieldset {
+        padding: 0.7rem;
+    }
+}
