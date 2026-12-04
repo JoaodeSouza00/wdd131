@@ -5,31 +5,32 @@
         font-family: 'Roboto', sans-serif;
         gap: 20px;
         justify-content: flex-start;
-        }
-        header {
+    }
+    header {
             justify-content: space-between;
             padding: 12px 30px;
-        }
+    }
 
-        header img {
+    header img {
             width: 45px;
-        }
+    }
 
-        header h2 {
+    header h2 {
             font-size: 18px;
-        }
+    }
 
-        header nav {
+    header nav {
             margin-left: auto;
-        }
+    }
+    
 
-.menu {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 30px;
-    list-style: none;
-}
+    .menu {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 30px;
+        list-style: none;
+    }
     .menu-hamburguer{
         display: none;
     }
