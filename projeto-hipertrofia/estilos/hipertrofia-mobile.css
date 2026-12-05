@@ -75,7 +75,7 @@ header h2 {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 65% center;
+    object-position: center;
     inset: 0;
 }
 
@@ -95,7 +95,11 @@ header h2 {
 
 .hero-conteudo {
     position: relative;
-    z-index: 2;
+    z-index: 1;
+    width: 100%;
+    padding: 2rem;
+    box-sizing: border-box;
+
     color: var(--cor-branco);
     padding: 30px 20px;
 
