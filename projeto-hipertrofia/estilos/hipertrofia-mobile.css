@@ -188,11 +188,14 @@ header h2 {
 
 
 .card img[src*="icone-pote"] {
-    transform: scale(1.15);
+    transform: scale(1.55);
 }
 
 .card img[src*="icone-hipertrofia"] {
-    transform: scale(0.85);
+    transform: scale(0.95);
+}
+.card img[src*="icone-calculadora"] {
+    transform: scale(0.75);
 }
 
 .calculo{

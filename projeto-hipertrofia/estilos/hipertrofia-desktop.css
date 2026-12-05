@@ -57,11 +57,6 @@
         object-fit: contain;
     }
 
-    .calculo img {
-    
-    width: 70px;
-    height: 70px;
-}
 
     .card .seta {
         display: none;
