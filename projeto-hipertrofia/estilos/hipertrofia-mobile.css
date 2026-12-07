@@ -265,45 +265,43 @@ footer{
 /*pag suplementação*/
 
  
-        table {
-            width: 100%;
-            border-collapse: separate;
-            border-spacing: 0;
-            border: 1px solid #ddd;
-            border-radius: 12px;
-            overflow: hidden;
-            font-family: Arial, sans-serif;
-        }
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid var(--cor-borda);
+    border-radius: 12px;
+    overflow: hidden;
+    font-family: 'Roboto', sans-serif;
+}
 
-        th {
-            background-color: #c81010;
-            color: white;
-            padding: 10px;
-            text-align: left;
-            font-weight: bold;
-        }
+th {
+    background-color: var(--cor-vermelho);
+    color: var(--cor-branco);
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+}
 
-        td {
-            padding: 9px 12px;
-            border-top: 1px solid #ddd;
-            border-right: 1px solid #ddd;
-            background-color: #f5f5f5;
-        }
+td {
+    padding: 12px;
+    border-top: 1px solid var(--cor-borda);
+    border-right: 1px solid var(--cor-borda);
+    background-color: var(--cor-branco);
+}
 
-        td:last-child,
-        th:last-child {
-            border-right: none;
-        }
+td:last-child,
+th:last-child {
+    border-right: none;
+}
 
-        td:first-child {
-            font-weight: bold;
-        }
+td:first-child {
+    font-weight: bold;
+}
 
-        tr:nth-child(even) td {
-            background-color: #eeeeee;
-        }
-
-
+tr:nth-child(even) td {
+    background-color: #f5f5f5;
+}
 :root {
     /* Cores principais */
     --cor-preto: #171717;
