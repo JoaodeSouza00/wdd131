@@ -1,8 +1,16 @@
-*{
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
+:root {
+    /* Cores principais */
+    --cor-preto: #171717;
+    --cor-vermelho: #D62828;
+    --cor-branco: #FFFFFF;
+    --cor-borda:#eeeeee;
+}
 
 .check {
     color: var(--cor-vermelho);
@@ -301,11 +309,4 @@ footer{
 
 .tabela-suplementos tr:nth-child(even) td {
     background-color: #f5f5f5;
-}
-:root {
-    /* Cores principais */
-    --cor-preto: #171717;
-    --cor-vermelho: #D62828;
-    --cor-branco: #FFFFFF;
-    --cor-borda:#eeeeee;
 }
