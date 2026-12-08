@@ -238,10 +238,6 @@ header h2 {
     transform: scale(0.75);
 }
 
-.calculo{
-    display: none;
-}
-
 .card h2 {
     font-size: 18px;
 }
