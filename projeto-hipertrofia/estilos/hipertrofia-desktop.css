@@ -23,6 +23,10 @@
             margin-left: auto;
     }
     
+    .hero-conteudo {
+    max-width: 75rem;
+    padding: 50px 30px;
+    }
 
     .menu {
         display: flex;

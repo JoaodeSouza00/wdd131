@@ -104,19 +104,17 @@ header h2 {
 .hero-conteudo {
     position: relative;
     z-index: 1;
+
     width: 100%;
     max-width: 75rem;
     margin: 0 auto;
-    padding: 2rem;
-    box-sizing: border-box;
-
-    color: var(--cor-branco);
     padding: 30px 20px;
 
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    color: var(--cor-branco);
 
-
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
 }
 
 .hero-conteudo h1{
@@ -132,23 +130,20 @@ header h2 {
 
 }
 
-.hero a{
-    background-color: var(--cor-vermelho);
-    border-radius: 5px;
-    padding: 5px 10px;
-    text-decoration: none !important;
-    grid-column: 1;
-}
-
 .calculadora {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
+
     color: var(--cor-branco);
-    justify-self: start;
+    background-color: var(--cor-vermelho);
+
     padding: 12px 20px;
+    border-radius: 5px;
+
     font-size: 1.1rem;
     font-weight: 700;
+    text-decoration: none;
 }
 
 .calculadora svg {
@@ -180,7 +175,7 @@ header h2 {
     align-items: center;
     gap: 15px;
 
-    width: 90%;
+    width: 100%;
     max-width: 400px;
 
     background-color: var(--cor-borda);
