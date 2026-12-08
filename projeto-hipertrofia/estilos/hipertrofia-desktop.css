@@ -1,50 +1,51 @@
 @media screen and (min-width: 44.75rem) {
-    .menu{
+    .menu {
         display: flex;
         flex-direction: row;
-        font-family: 'Roboto', sans-serif;
-        gap: 30px;
-        justify-content: flex-start;
         align-items: center;
+        justify-content: flex-start;
+        gap: 30px;
+        font-family: 'Roboto', sans-serif;
         list-style: none;
     }
+
     header {
-            justify-content: space-between;
-            padding: 12px 30px;
+        justify-content: space-between;
+        padding: 12px 30px;
     }
 
     header img {
-            width: 45px;
+        width: 45px;
     }
 
     header h2 {
-            font-size: 18px;
+        font-size: 18px;
     }
 
     header nav {
-            margin-left: auto;
+        margin-left: auto;
     }
-    
-    .hero-conteudo {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(250px, 0.8fr);
-    align-content: center;
-    column-gap: 30px;
 
-    max-width: 75rem;
-    min-height: 450px;
-    padding: 50px 30px;
+    .hero-conteudo {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(250px, 0.8fr);
+        align-content: center;
+        column-gap: 30px;
+        max-width: 75rem;
+        min-height: 450px;
+        padding: 50px 30px;
     }
 
     .hero-conteudo h1,
     .hero-conteudo p {
         grid-column: 1;
     }
+
     .menu a {
         padding: 12px 10px;
     }
 
-    .menu-hamburguer{
+    .menu-hamburguer {
         display: none;
     }
 
@@ -54,15 +55,17 @@
         justify-content: center;
         gap: 15px;
     }
+
     .fatores-hipertrofia {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    align-items: stretch;
-}
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        align-items: stretch;
+    }
 
     .fatores-hipertrofia > h2 {
         grid-column: 1 / -1;
     }
+
     .card {
         display: flex;
         flex-direction: column;
@@ -78,19 +81,17 @@
         object-fit: contain;
     }
 
-
     .card .seta {
         display: none;
     }
 
     .informacoes {
-    display: grid;
-    grid-template-columns: 1fr 300px;
-    align-items: center;
-    
-    padding: 20px;
-    margin: 0 100px 0 100px;
-    gap: 15px;
+        display: grid;
+        grid-template-columns: 1fr 300px;
+        align-items: center;
+        padding: 20px;
+        margin: 0 100px;
+        gap: 15px;
     }
 
     .informacoes img {
@@ -99,30 +100,11 @@
         height: auto;
         object-fit: cover;
         border-radius: 10px;
-
-        
     }
-
 }
 
-
-
-
-
 @media screen and (min-width: 40rem) {
-
     .pagina-hipertrofia .hero-conteudo {
-        display: grid;
         grid-template-columns: minmax(0, 1fr) minmax(220px, 0.8fr);
-        align-content: center;
-
-        width: 100%;
-        max-width: 75rem;
     }
-
-    .pagina-hipertrofia .hero-conteudo h1,
-    .pagina-hipertrofia .hero-conteudo p {
-        grid-column: 1;
-    }
-
 }
