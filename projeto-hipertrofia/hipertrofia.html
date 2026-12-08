@@ -53,7 +53,7 @@
             </div>
         </section>
 
-        <section class="atalhos">
+        <section class="atalhos fatores-hipertrofia">
             <h2>Fatores para ganho de massa</h2>
 
             <div class="card">
@@ -87,17 +87,103 @@
             </div>
         </section>
 
-        <section class="informacoes">
-            <div class="informacoes-conteudo">
-                <h2>Por que usar o site?</h2>
-                <ul>
-                    <li><span class="check">✔</span> Informações confiáveis</li>
-                    <li><span class="check">✔</span> Ferramentas práticas</li>
-                    <li><span class="check">✔</span> Conteúdo direto e <strong>objetivo</strong></li>
-                </ul>
+
+        <section class="calculadora-container" id="calculadora">
+
+            <div class="calculadora-titulo">
+                <h2>Calculadora de Necessidades Diárias</h2>
+                <p>Descubra suas necessidades nutricionais estimadas.</p>
             </div>
-            <img src="imagens/refeicao-saudavel.jpg" alt="Refeição saudável com frutas, ovos e cereais">
+
+            <form id="form-calculadora">
+
+                <div class="campo">
+                    <label for="altura">Altura (m)</label>
+                    <input
+                        type="number"
+                        id="altura"
+                        name="altura"
+                        min="1"
+                        max="2.5"
+                        step="0.01"
+                        placeholder="Ex.: 1.80"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="peso">Peso (kg)</label>
+                    <input
+                        type="number"
+                        id="peso"
+                        name="peso"
+                        min="20"
+                        max="350"
+                        step="0.1"
+                        placeholder="Ex.: 82"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="idade">Idade (anos)</label>
+                    <input
+                        type="number"
+                        id="idade"
+                        name="idade"
+                        min="18"
+                        max="100"
+                        step="1"
+                        placeholder="Ex.: 28"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="nivel-treinamento">Nível de treinamento</label>
+                    <select id="nivel-treinamento" name="nivel-treinamento" required>
+                        <option value="">Selecione seu nível</option>
+                        <option value="iniciante">Iniciante</option>
+                        <option value="intermediario">Intermediário</option>
+                        <option value="avancado">Avançado</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="botao-calcular">
+                    Calcular Necessidades
+                </button>
+
+            </form>
+
+            <section class="resultados" id="resultados" aria-live="polite">
+
+                <h2>Sua necessidade diária (estimativa)</h2>
+
+                <div class="resultado-item">
+                    <h3>Proteína</h3>
+                    <p id="resultado-proteina">-- g/dia</p>
+                </div>
+
+                <div class="resultado-item">
+                    <h3>Água</h3>
+                    <p id="resultado-agua">-- L/dia</p>
+                </div>
+
+                <div class="resultado-item">
+                    <h3>Creatina</h3>
+                    <p id="resultado-creatina">3 a 5 g/dia</p>
+                </div>
+
+            </section>
+
+            <p class="aviso-calculadora">
+                Os valores apresentados são estimativas de referência.
+                As necessidades individuais podem variar conforme fatores
+                como saúde, alimentação, clima e intensidade dos exercícios.
+            </p>
+
         </section>
+
     </main>
 
     <footer>

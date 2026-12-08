@@ -45,7 +45,15 @@
         justify-content: center;
         gap: 15px;
     }
+    .fatores-hipertrofia {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+}
 
+    .fatores-hipertrofia > h2 {
+        grid-column: 1 / -1;
+    }
     .card {
         display: flex;
         flex-direction: column;
