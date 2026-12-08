@@ -110,3 +110,25 @@
     }
 
 }
+
+
+
+
+
+@media screen and (min-width: 40rem) {
+
+    .pagina-hipertrofia .hero-conteudo {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(220px, 0.8fr);
+        align-content: center;
+
+        width: 100%;
+        max-width: 75rem;
+    }
+
+    .pagina-hipertrofia .hero-conteudo h1,
+    .pagina-hipertrofia .hero-conteudo p {
+        grid-column: 1;
+    }
+
+}
