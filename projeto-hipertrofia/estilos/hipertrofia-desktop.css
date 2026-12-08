@@ -35,6 +35,11 @@
         gap: 30px;
         list-style: none;
     }
+    
+    .menu a {
+        padding: 12px 10px;
+    }
+
     .menu-hamburguer{
         display: none;
     }
