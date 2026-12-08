@@ -52,3 +52,12 @@ formulario.addEventListener("submit", function (evento) {
     document.querySelector("#resultado-creatina").textContent =
         "3 a 5 g/dia";
 });
+
+ /**Responsividade do menu */
+
+const botaoMenu = document.querySelector(".menu-hamburguer");
+const menu = document.querySelector(".menu");
+
+botaoMenu.addEventListener("click", function () {
+    menu.classList.toggle("aberto");
+});

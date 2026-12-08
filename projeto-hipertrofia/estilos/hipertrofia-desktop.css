@@ -24,10 +24,20 @@
     }
     
     .hero-conteudo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(250px, 0.8fr);
+    align-content: center;
+    column-gap: 30px;
+
     max-width: 75rem;
+    min-height: 450px;
     padding: 50px 30px;
     }
 
+    .hero-conteudo h1,
+    .hero-conteudo p {
+        grid-column: 1;
+    }
     .menu {
         display: flex;
         flex-direction: row;
