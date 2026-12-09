@@ -264,7 +264,7 @@ button {
 }
 
 .informacoes{
-    border-top: 10px var(--cor-preto);
+    border-top: 10px solid var(--cor-preto);
     padding: 5px;
     margin-bottom: 15px;
     margin-left: 15px;
