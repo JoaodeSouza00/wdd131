@@ -1,0 +1,229 @@
+:root {
+  --preto: #171717;
+  --vermelho: #d62828;
+  --branco: #ffffff;
+  --cinza: #e5e5e5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--preto);
+  background-color: var(--branco);
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Montserrat", Arial, sans-serif;
+  line-height: 1.25;
+  color: var(--preto);
+}
+
+a {
+  color: var(--vermelho);
+}
+
+a:hover,
+a:focus {
+  color: var(--preto);
+}
+
+/* Cabeçalho e navegação */
+header {
+  padding: 1.5rem 1rem 0;
+  text-align: center;
+  background-color: var(--preto);
+  border-bottom: 4px solid var(--vermelho);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  color: var(--branco);
+}
+
+.autor {
+  margin: 0.25rem 0 1rem;
+  color: var(--cinza);
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--branco);
+}
+
+nav a:hover,
+nav a:focus {
+  color: var(--branco);
+  background-color: var(--vermelho);
+}
+
+/* Conteúdo */
+main {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+section {
+  padding: 1rem 0 1.5rem;
+  border-bottom: 1px solid var(--cinza);
+}
+
+section:last-of-type {
+  border-bottom: none;
+}
+
+h2 {
+  margin-top: 0;
+  padding-left: 0.75rem;
+  font-size: 1.5rem;
+  border-left: 6px solid var(--vermelho);
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+/* Paleta de cores */
+.paleta {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.cor {
+  padding: 1rem;
+  border: 1px solid var(--cinza);
+  border-radius: 8px;
+}
+
+.cor h3 {
+  margin: 0.75rem 0 0.25rem;
+}
+
+.cor p {
+  margin: 0.25rem 0;
+}
+
+.codigo {
+  font-weight: 700;
+}
+
+.amostra {
+  height: 4rem;
+  border: 1px solid var(--preto);
+  border-radius: 6px;
+}
+
+.amostra-preto {
+  background-color: var(--preto);
+}
+
+.amostra-vermelho {
+  background-color: var(--vermelho);
+}
+
+.amostra-branco {
+  background-color: var(--branco);
+}
+
+/* Tipografia */
+.fontes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.fonte {
+  padding: 1rem;
+  border: 1px solid var(--cinza);
+  border-radius: 8px;
+}
+
+.fonte h3 {
+  margin-top: 0;
+}
+
+.exemplo-titulo {
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.fonte p {
+  margin-bottom: 0;
+}
+
+.paragrafo-colorido {
+  padding: 1rem;
+  color: var(--branco);
+  background-color: var(--vermelho);
+  border-radius: 8px;
+}
+
+/* Wireframes */
+figure {
+  margin: 1.5rem 0;
+  padding: 0.75rem;
+  text-align: center;
+  border: 1px solid var(--cinza);
+  border-radius: 8px;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  font-weight: 700;
+}
+
+/* Rodapé */
+footer {
+  padding: 1rem;
+  text-align: center;
+  color: var(--branco);
+  background-color: var(--preto);
+  border-top: 4px solid var(--vermelho);
+}
+
+footer p {
+  margin: 0;
+}
+
+/* Telas maiores */
+@media (min-width: 700px) {
+  header h1 {
+    font-size: 2.25rem;
+  }
+
+  .paleta {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .fontes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
