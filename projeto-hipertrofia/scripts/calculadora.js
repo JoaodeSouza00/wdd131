@@ -1,20 +1,76 @@
 
 const formulario = document.querySelector("#form-calculadora");
 
-if(formulario){
+// Recuperar o histórico salvo no navegador
+let historico = JSON.parse(localStorage.getItem("historico-calculos")) || [];
 
+// Calcular as necessidades nutricionais
+function calcularNecessidades(peso, nivel) {
+    let fatorProteina;
 
+    if (nivel === "iniciante") {
+        fatorProteina = 1.6;
+    } else if (nivel === "intermediario") {
+        fatorProteina = 1.8;
+    } else {
+        fatorProteina = 2.0;
+    }
 
+    return {
+        proteina: peso * fatorProteina,
+        agua: (peso * 35) / 1000,
+        creatina: "3 a 5 g/dia"
+    };
+}
+
+// Formatar os resultados
+function formatar(valor) {
+    return valor.toLocaleString("pt-BR", {
+        maximumFractionDigits: 1
+    });
+}
+
+// Exibir o histórico na página
+function renderizarHistorico() {
+    const lista = document.querySelector("#lista-historico");
+    const mensagem = document.querySelector("#historico-vazio");
+
+    if (!lista || !mensagem) return;
+
+    lista.innerHTML = "";
+
+    mensagem.style.display = historico.length === 0 ? "block" : "none";
+
+    historico.forEach(function (calculo) {
+        const item = document.createElement("li");
+
+        item.textContent =
+            `${calculo.data} - ${calculo.peso} kg | ` +
+            `Proteína: ${formatar(calculo.proteina)} g | ` +
+            `Água: ${formatar(calculo.agua)} L`;
+
+        lista.appendChild(item);
+    });
+}
+
+// Salvar histórico no navegador
+function salvarHistorico() {
+    localStorage.setItem(
+        "historico-calculos",
+        JSON.stringify(historico)
+    );
+}
+
+// Executar o cálculo ao enviar o formulário
+if (formulario) {
     formulario.addEventListener("submit", function (evento) {
         evento.preventDefault();
 
-        // Capturar os valores dos campos
         const altura = Number(document.querySelector("#altura").value);
         const peso = Number(document.querySelector("#peso").value);
         const idade = Number(document.querySelector("#idade").value);
         const nivel = document.querySelector("#nivel-treinamento").value;
 
-        // Validar os dados
         if (
             altura < 1 || altura > 2.5 ||
             peso < 20 || peso > 350 ||
@@ -25,44 +81,58 @@ if(formulario){
             return;
         }
 
-        // Definir o fator de proteína conforme o treinamento
-        let fatorProteina;
+        const resultados = calcularNecessidades(peso, nivel);
 
-        if (nivel === "iniciante") {
-            fatorProteina = 1.6;
-        } else if (nivel === "intermediario") {
-            fatorProteina = 1.8;
-        } else if (nivel === "avancado") {
-            fatorProteina = 2.0;
-        }
-
-        // Calcular as necessidades estimadas
-        const proteina = peso * fatorProteina;
-        const agua = (peso * 35) / 1000;
-
-        // Formatar os resultados
-        const formatar = (valor) =>
-            valor.toLocaleString("pt-BR", {
-                maximumFractionDigits: 1
-            });
-
-        // Atualizar os resultados na página
         document.querySelector("#resultado-proteina").textContent =
-            `${formatar(proteina)} g/dia`;
+            `${formatar(resultados.proteina)} g/dia`;
 
         document.querySelector("#resultado-agua").textContent =
-            `${formatar(agua)} L/dia`;
+            `${formatar(resultados.agua)} L/dia`;
 
         document.querySelector("#resultado-creatina").textContent =
-            "3 a 5 g/dia";
+            resultados.creatina;
+
+        // Criar objeto com os dados do cálculo
+        const novoCalculo = {
+            altura: altura,
+            peso: peso,
+            idade: idade,
+            nivel: nivel,
+            proteina: resultados.proteina,
+            agua: resultados.agua,
+            data: new Date().toLocaleDateString("pt-BR")
+        };
+
+        historico.unshift(novoCalculo);
+
+        // Manter somente os 10 cálculos mais recentes
+        historico = historico.slice(0, 10);
+
+        salvarHistorico();
+        renderizarHistorico();
     });
 }
- /**Responsividade do menu */
 
+// Limpar o histórico
+const botaoLimpar = document.querySelector("#limpar-historico");
 
+if (botaoLimpar) {
+    botaoLimpar.addEventListener("click", function () {
+        historico = [];
+        salvarHistorico();
+        renderizarHistorico();
+    });
+}
+
+// Carregar o histórico ao abrir a página
+renderizarHistorico();
+
+// Menu de navegação
 const botaoMenu = document.querySelector(".menu-hamburguer");
 const menu = document.querySelector(".menu");
 
-botaoMenu.addEventListener("click", function () {
-    menu.classList.toggle("aberto");
-});
+if (botaoMenu && menu) {
+    botaoMenu.addEventListener("click", function () {
+        menu.classList.toggle("aberto");
+    });
+}
